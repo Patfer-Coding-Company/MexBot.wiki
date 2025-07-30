@@ -25,9 +25,9 @@ Built by [Patfer Coding Company](https://github.com/Patfer-Coding-Company), MexB
 MexBot is currently in **early private access**.  
 To request access, partnership, or licensing:
 
-📩 Contact: [patrick.blanz@pm.me](mailto:patrick.blanz@pm.me)  
+📩 Contact: [patrick.blanks82@gmail.com](mailto:patrick.blanks82@gmail.com)  
 💼 Sponsor the project: [github.com/sponsors/Patfer-Coding-Company](https://github.com/sponsors/Patfer-Coding-Company)  
-🌍 Built with ❤️ in Sallavera, Mexico
+🌍 Built with ❤️ in Sayavedra, Atizapan de Zaragoza, Mexico, Mexico
 
 ---
 
