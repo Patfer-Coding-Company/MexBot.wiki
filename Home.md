@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Patfer-Coding-Company/MexBot/main/assets/mexbot-logo.png" alt="MexBot Logo" width="120" />
+<img src="https://github.com/Patfer-Coding-Company/MexBot/blob/master/logo.png" alt="MexBot Logo" width="120" />
 
 # 🤖 MexBot — AI Browser Automation, Built in Mexico 🇲🇽
 
